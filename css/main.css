@@ -1,0 +1,35 @@
+html,body {
+    margin:0;
+    padding: 0;
+    background-color: #edefc0;
+    color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+
+}
+P{
+    margin: 5px;
+    padding: 5px;
+    background-color: #79bf6b;
+    color: #f3ff00;
+    opacity: 0.8;
+}
+.first-page {
+
+}
+.second-page {
+
+}
+.thursday{
+    background-color: #f4abb5;
+    margin-top: 20px;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+#He{
+    background-color: #b5b0ef;
+    text-align: center;
+}
+a:hover {
+    text-decoration: underline;
+}
