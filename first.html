@@ -34,18 +34,42 @@
 
         console.log(x);
 
+       var listOfFruit = [
+           'orange',
+           'apple',
+           'tomato'
+       ]; //a list/ array
+
+        var listOfImages = [
+            'https://p1.itc.cn/q_70/images01/20221118/275549eb41b446a2bd264649c9482a03.jpeg'
+        ];
+
+        listOfFruit[3] = 'pear';
+
+        console.log(listOfFruit[3]);
+
+
+        document.getElementById('He').innerText = "Paul";
+
+        function init() {
+            document.getElementById('He').innerText = "Paul";
+            document.getElementById('swapimage').src= listOfImages[0];
+            document.getElementById('swapimage').style.width= '50xp';
+        }
+
+
 
 
     </script>
 </head>
-<body>
+<body onload="init()">
 
     <p class="thursday" id="He">Hello world!!!</p>
     <p class="thursday">Goodbye....</p>
     <p>Yellow Brick....</p>
     <p>Road....</p>
     Not in a paragraph
-    <p><img width="100%" src="images/141.jpg" alt="141"></p>
+    <p><img id="swapimage" width="100%" src="images/141.jpg" alt="141"></p>
 
     <video width="100%" controls>
        <source src="video/232.mp4" type="video/mp4">
