@@ -1,0 +1,46 @@
+<html>
+<head>
+    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    <script>
+
+    </script>
+    <style>
+        canvas{
+            width: 100px;
+            height: 100px;
+            background-color: #f68292;
+        }
+    </style>
+    <script>
+        function init() {
+            //alert('gdgdg');
+            var myCanvas = document.getElementById("myCanvas");
+            var myCanvasContext = myCanvas.getContext("2d");
+            var myImage = document.getElementById("he");
+
+            var newImage = new Image();
+
+            newImage.onload = function(){
+                myCanvasContext.drawImage(newImage, 0, 30,1000,200);
+
+            }
+
+            newImage.src = myImage.src;
+        }
+    </script>
+</head>
+<body>
+<!--<a-scene>-->
+<!--    <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9"></a-box>-->
+<!--    <a-box position="0 0.5 -2" rotation="0 45 0" color="#4CC3D7"></a-box>-->
+<!--    <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E"></a-sphere>-->
+<!--&lt;!&ndash;    <a-cylinder position="1 0.75 -3" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>&ndash;&gt;-->
+<!--    <a-plane position="0 0 -4" rotation="-90 0 0" width="4" height="4" color="#7BC8A4"></a-plane>-->
+<!--    <a-sky color="#ffff00"></a-sky>-->
+<!--</a-scene>-->
+
+    <canvas id="canvas"></canvas>
+    <img src="images/141.jpg" id="he" width="100px" height="100px">
+
+</body>
+</html>
